@@ -67,7 +67,7 @@ AI-powered tool to transform YouTube videos and web articles into concise, actio
 ## 📊 Tech Stack
 
 - **AI Model**: Groq Cloud (Llama-3.3-70b-versatile)
-- **Transcription**: OpenAI Whisper
+- **Transcription**: OpenAI Whisper 
 - **Framework**: Streamlit + LangChain
 - **Video Processing**: yt-dlp
 - **Web Scraping**: BeautifulSoup4
@@ -108,7 +108,7 @@ cp .env.example .env
 streamlit run app.py
 ```
 
-## 🌐 Live Demo
+## 🌐 Live Demo (Deployed on Huggingface space)
 
 Try it now: [Hugging Face Spaces](https://huggingface.co/spaces/attentionseeker/genai-youtube-web-summarizer)
 
